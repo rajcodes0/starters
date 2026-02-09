@@ -8,7 +8,7 @@ React is also available in this projects
 ## Repository Overview
 This repository includes a variety of coding projects, each designed to explore different aspects of programming. From interactive web designs to mini-games and more, **Starters** is all about experimenting and learning. 🎨📂⚙️
 
-### Examples of Projects:
+### Examples of Projects: --
 - **Interactive Web Pages:** Fun and functional web designs using HTML, CSS, and JavaScript.
 - **Games:** Browser-based games like Tic-Tac-Toe and Zombie Shooter.
 - **Web Components:** Login pages inspired by top tech platforms (Google, Microsoft, etc.).
