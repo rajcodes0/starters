@@ -10,7 +10,7 @@ This repository includes a variety of coding projects, each designed to explore 
 
 ### Examples of Projects: --
 - **Interactive Web Pages:** Fun and functional web designs using HTML, CSS, and JavaScript.
-- **Games:** Browser-based games like Tic-Tac-Toe and Zombie Shooter.
+
 - **Web Components:** Login pages inspired by top tech platforms (Google, Microsoft, etc.).
 - **Creative Experiments:** Projects exploring animations, effects, and interactive tools.
 
