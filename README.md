@@ -2,7 +2,7 @@
 
 Welcome to **Starters**, a collection of small and intermediate coding projects that showcase the journey of a developer. Whether you’re here to learn, explore, or find inspiration, this repository aims to provide something valuable for everyone. ✨🚀💻
 
-React is also available
+React is also available in this projects
 
 
 ## Repository Overview
